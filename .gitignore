@@ -1,0 +1,37 @@
+# Node.js
+node_modules/
+dist/
+*.log
+
+# Vim / Neovim
+**/*.swp
+**/*.swo
+**/.netrwhist
+**/.tags
+**/.viminfo
+**/.session
+**/.unwanted_sessions
+**/.undo
+**/.bak
+
+# Neovim specific
+~/.local/share/nvim
+~/.local/share/nvim/swap
+~/.local/share/nvim/undo
+~/.local/share/nvim/backups
+~/.local/share/nvim/shada
+
+# Codeium keys (or other sensitive API keys)
+**/codeium_keys.json
+**/.codeium/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDE and editor specific files
+.idea/
+.vscode/
+
